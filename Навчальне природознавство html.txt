@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Знайомство із Сонячною системою</title>
+</head>
+<body style="background-color: #000000; color: #ffffff; margin: 0; padding: 0; font-family: sans-serif;">
+
+    <!-- Таблиця на 100% ширини без меж із чорним тлом -->
+    <table width="100%" border="0" cellspacing="0" cellpadding="15" style="background-color: #000000;">
+        <tr>
+            <td width="15%" align="center" valign="middle">
+                <img src="universe.jpg" alt="Всесвіт" width="100%">
+            </td>
+            <td width="85%" align="center" valign="middle">
+                <h1 style="color: #ffff00; font-family: 'Arial Black', sans-serif; font-size: 28px; text-transform: uppercase;">
+                    Знайомство із Сонячною системою
+                </h1>
+            </td>
+        </tr
+        <tr>
+       
+            <td width="15%" valign="top" align="center" style="border-right: 1px solid #333;">
+                <p><a href="index.html" style="color: #00ffff;"><img src="sun.jpg" alt="Сонце" width="50"><br>Сонце</a></p>
+                <p><a href="mercury.html" style="color: #00ffff;"><img src="mercury.jpg" alt="Меркурій" width="50"><br>Меркурій</a></p>
+                <p><a href="venus.html" style="color: #00ffff;"><img src="venus.jpg" alt="Венера" width="50"><br>Венера</a></p>
+                <p><a href="earth.html" style="color: #00ffff;"><img src="earth.jpg" alt="Земля" width="50"><br>Земля</a></p>
+                <p><a href="mars.html" style="color: #00ffff;"><img src="mars.jpg" alt="Марс" width="50"><br>Марс</a></p>
+                <p><a href="jupiter.html" style="color: #00ffff;"><img src="jupiter.jpg" alt="Юпітер" width="50"><br>Юпітер</a></p>
+                <p><a href="saturn.html" style="color: #00ffff;"><img src="saturn.jpg" alt="Сатурн" width="50"><br>Сатурн</a></p>
+                <p><a href="uranus.html" style="color: #00ffff;"><img src="uranus.jpg" alt="Уран" width="50"><br>Уран</a></p>
+                <p><a href="neptune.html" style="color: #00ffff;"><img src="neptune.jpg" alt="Нептун" width="50"><br>Нептун</a></p>
+                <p><a href="pluto.html" style="color: #00ffff;"><img src="pluto.jpg" alt="Плутон" width="50"><br>Плутон</a></p>
+                <hr>
+                <p><a href="index.html" style="color: #ff00ff; font-weight: bold;">На головну</a></p>
+            </td>
+            
+            <!-- Друга комірка: Вміст сторінки (85%) -->
+            <td width="85%" valign="top" style="line-height: 1.6; font-size: 18px;">
+                <p>Тисячі років люди вдивлялися в нічне небо. Вони помічали, як яскраві вогники рухаються по небу, і мріяли хоч щось дізнатися про них...</p>
+                <p style="color: #ff4500; font-weight: bold;">Стародавні греки саме ці зірки і назвали планетами, що означає «мандрувати».</p>
+                <p>Римляни називали ці п'ять планет на честь своїх богів: Меркурій, Венера, Марс, Юпітер, Сатурн.</p>
+                <p>9 планет, що обертаються навколо Сонця, і саме Сонце утворюють Сонячну систему.</p>
+                
+                <img src="solar_system_right.jpg" alt="Ілюстрація" align="right" style="margin-left: 20px; width: 250px;">
+                
+                <p>Сучасні вчені поділили планети на <span style="color: #1e90ff; font-weight: bold;">зовнішні</span> та <span style="color: #ff4500; font-weight: bold;">внутрішні</span>.</p>
+                <p><span style="color: #ff4500; font-weight: bold;">Внутрішні планети</span> називають земними, оскільки вони щільні, кам'янисті й тверді. До цієї групи належать:</p>
+<ol>
+                    <li>Меркурій;</li>
+                    <li>Венера;</li>
+                    <li>Земля;</li>
+                    <li>Марс.</li>
+                </ol>
+                <p><span style="color: #1e90ff; font-weight: bold;">Зовнішні планети</span> газоподібні, вони більші за розміром за земні, але менш тверді.</p>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
